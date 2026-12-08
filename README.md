@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="deco-banner.svg" alt="DecoTime — Make every day your own" width="100%"/>
+  <img src="DecoTime_banner.png" alt="DecoTime — Make every day your own" width="100%"/>
 </p>
 
 <div align="center">
